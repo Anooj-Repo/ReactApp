@@ -1,0 +1,19 @@
+
+ABC Bank is one of the largest multinational banks, serving over 150 million customers across retail, SME, and corporate banking segments. Every day, the bank handles thousands of new customer onboarding requests alongside millions of existing customer transactions — each carrying unique compliance, risk, and fraud implications.
+
+Today, the bank operates across two fundamentally broken workflows:
+
+Problem 1 — New Customer Onboarding is a fragmented, manual, multi-day process spanning disconnected systems including CRM, Core Banking, AML Screening, KYC, Risk, Fraud Detection, Credit Bureau, and Government Identity Verification. Customers endure 2–5 day wait times, repeated document submissions, and zero visibility into their application status.
+
+Problem 2 — Existing Customer Fraud Detection is reactive, rule-based, and siloed. Fraud analysts manually review flagged transactions with no unified intelligence across channels, behavioural history, device signals, or geospatial patterns. By the time a fraud is confirmed, customer damage is already done.
+
+The bank is losing customers, revenue, and regulatory standing because its AI maturity has not kept pace with its scale.
+
+Business Objective
+Design and build an Enterprise Agentic AI Banking Platform that autonomously manages two mission-critical customer lifecycle journeys:
+
+New Customer Intelligent Onboarding — An AI-orchestrated, end-to-end onboarding engine that understands customer intent through voice or chat, collects and verifies documents, performs KYC, runs compliance and risk checks in parallel, recommends the most suitable banking products, and creates verified accounts — all with minimal human intervention.
+
+Existing Customer Real-Time Fraud Intelligence — A proactive, multi-signal fraud detection system that continuously analyses behavioural patterns, transaction anomalies, device fingerprints, and geospatial data for existing customers, and autonomously triggers investigation, customer alerts, and account safeguards — escalating to human analysts only when thresholds demand it.
+
+Both journeys must be explainable, auditable, compliant, and observable in real time on an enterprise-grade dashboard.
